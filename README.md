@@ -6,10 +6,11 @@ I'm a final-year dual-degree student at **IIT Kharagpur**, working on reinforcem
 
 ## Research
 
-I'm interested in what agents learn to remember and whether that memory stays useful as tasks change. I study whether a model's hidden states can help it learn to reason. I want to understand how agents learn reasoning skills from their own experience and combine them to solve new problems. I'm also interested in how RL agents use problem structure to coordinate decisions with limited data, and how uncertainty in their value estimates should affect those decisions.
+I study how rewards shape learning, how agents use memory, and how problem structure helps them coordinate decisions. I'm also interested in how agents learn reasoning skills from experience and combine them to solve new problems.
 
-- **[LaViDA](https://pritishsaha92.github.io/research/#lavida):** My bachelor's thesis at IIT Kharagpur studies learning signals for mathematical reasoning beyond final-answer rewards.
-- **[MARS](https://pritishsaha92.github.io/research/#predictive-state):** At the Cambridge AI Safety Hub, I study how sequence models represent partly observed environments, using exact Bayesian beliefs as a reference.
+- **[Reward shaping in GRPO](https://github.com/PritishSaha92/grpo-reward-shaping):** My bachelor's thesis led to an audit of how reward shaping changes credit assignment for mathematical reasoning. Submitted to MATH4AI at AAAI 2027. [Paper](https://pritishsaha92.github.io/predictive-is-not-actionable/assets/paper/grpo-reward-shaping.pdf) · [Illustrated article](https://pritishsaha92.github.io/predictive-is-not-actionable/).
+- **[MARS](https://pritishsaha92.github.io/research/#predictive-state):** At the Cambridge AI Safety Hub, I study how RL changes predictive memory and whether it remains useful for decisions and new goals.
+- **[Master's thesis](https://pritishsaha92.github.io/research/#mtp):** I study how problem structure helps RL agents coordinate decisions, using maintenance planning as a test case.
 - **[Mixture of Chapters](https://arxiv.org/abs/2603.21096):** Sparse access to a large learned memory bank in transformers. Co-author; ICLR 2026 New Frontiers in Associative Memory Workshop.
 - **[GRIT](https://arxiv.org/abs/2601.00231):** Geometry-aware fine-tuning with low-rank adapters, developed at RAAPID INC. First-author preprint.
 
