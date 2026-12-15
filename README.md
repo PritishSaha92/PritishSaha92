@@ -1,19 +1,22 @@
 # Pritish Saha
 
-I'm a final-year dual-degree student at **IIT Kharagpur**, working on reinforcement learning, reasoning, and memory.
+I'm a final-year dual-degree student at **IIT Kharagpur** working on reinforcement learning and language model post-training. I'm interested in how agents learn from experience and combine reasoning skills to solve new problems.
 
-[Website](https://pritishsaha92.github.io/) · [Email](mailto:pritish171@gmail.com) · [Google Scholar](https://scholar.google.com/citations?user=gmXhzpMAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/pritish-saha-436a1922a/) · [CV](https://pritishsaha92.github.io/data/Pritish_CV.pdf)
+[Website](https://pritishsaha92.github.io/) · [Blog](https://pritishsaha92.github.io/blog/) · [Google Scholar](https://scholar.google.com/citations?user=gmXhzpMAAAAJ&hl=en) · [Hugging Face](https://huggingface.co/Pritish92) · [LinkedIn](https://www.linkedin.com/in/pritish-saha-436a1922a/) · [CV](https://pritishsaha92.github.io/data/Pritish_CV.pdf) · [Email](mailto:pritish171@gmail.com)
 
-## Research
+## What I'm working on
 
-I study how rewards shape learning, how agents use memory, and how problem structure helps them coordinate decisions. I'm also interested in how agents learn reasoning skills from experience and combine them to solve new problems.
+As a [MARS fellow](https://pritishsaha92.github.io/research/#predictive-state) at the Cambridge AI Safety Hub, I study how rewards shape what agents remember and whether that memory stays useful when their goals change.
 
-- **[Reward shaping in GRPO](https://github.com/PritishSaha92/grpo-reward-shaping):** My bachelor's thesis led to an audit of how reward shaping changes credit assignment for mathematical reasoning. Submitted to MATH4AI at AAAI 2027. [Paper](https://pritishsaha92.github.io/predictive-is-not-actionable/assets/paper/grpo-reward-shaping.pdf) · [Illustrated article](https://pritishsaha92.github.io/predictive-is-not-actionable/).
-- **[MARS](https://pritishsaha92.github.io/research/#predictive-state):** At the Cambridge AI Safety Hub, I study how RL changes predictive memory and whether it remains useful for decisions and new goals.
-- **[Master's thesis](https://pritishsaha92.github.io/research/#mtp):** I study how problem structure helps RL agents coordinate decisions, using maintenance planning as a test case.
-- **[Mixture of Chapters](https://arxiv.org/abs/2603.21096):** Sparse access to a large learned memory bank in transformers. Co-author; ICLR 2026 New Frontiers in Associative Memory Workshop.
-- **[GRIT](https://arxiv.org/abs/2601.00231):** Geometry-aware fine-tuning with low-rank adapters, developed at RAAPID INC. First-author preprint.
+My [master's thesis](https://pritishsaha92.github.io/research/#mtp) looks at how an RL agent decides which repairs to group into a single maintenance visit and which can wait.
 
-I've also worked on clinical NLP at RAAPID INC and transaction graphs for fraud review at Axis Bank.
+## Selected work
 
-I'm graduating in **May 2027** and looking for full-time roles in machine learning research and engineering.
+- **[Halo](https://github.com/PritishSaha92/halo/tree/submission/competition)** — I trained a policy to decide when to trust a model's answer, double-check it, search Wikipedia or abstain. [Write-up](https://huggingface.co/spaces/Pritish92/halo-when-to-verify)
+- **[Reward shaping in GRPO](https://github.com/PritishSaha92/grpo-reward-shaping)** — In my bachelor's thesis, I shuffled penalties among wrong answers to the same maths problem to see how the gradient changed. [Paper](https://pritishsaha92.github.io/predictive-is-not-actionable/assets/paper/grpo-reward-shaping.pdf) · [Illustrated article](https://pritishsaha92.github.io/predictive-is-not-actionable/)
+- **[GRIT](https://arxiv.org/abs/2601.00231)** — At RAAPID, we used loss curvature to adjust the rank of each LoRA adapter. I'm the first author of the preprint and wrote Triton kernels for the optimizer.
+- **[Mixture of Chapters](https://arxiv.org/abs/2603.21096)** — We split a transformer's learned memory into chapters so it can read just the ones it needs. ICLR 2026 NFAM Workshop. [Code](https://github.com/Tasmay-Tibrewal/Memory)
+
+I've also worked on correcting reasoning errors at [TurboML](https://pritishsaha92.github.io/experience/#turboml), clinical NLP at RAAPID and transaction graphs for fraud review at Axis Bank.
+
+I graduate in **May 2027** and I'm looking for full-time roles in ML research and engineering.
