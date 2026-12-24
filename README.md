@@ -13,8 +13,8 @@ My [master's thesis](https://pritishsaha92.github.io/research/#mtp) looks at how
 ## Selected work
 
 - **[Halo](https://github.com/PritishSaha92/halo/tree/submission/competition)** — I trained a policy to decide when to trust a model's answer, double-check it, search Wikipedia or abstain. [Write-up](https://huggingface.co/spaces/Pritish92/halo-when-to-verify)
-- **[Reward shaping in GRPO](https://github.com/PritishSaha92/grpo-reward-shaping)** — In my bachelor's thesis, I shuffled penalties among wrong answers to the same maths problem to see how the gradient changed. [Paper](https://pritishsaha92.github.io/predictive-is-not-actionable/assets/paper/grpo-reward-shaping.pdf) · [Illustrated article](https://pritishsaha92.github.io/predictive-is-not-actionable/)
-- **[GRIT](https://arxiv.org/abs/2601.00231)** — At RAAPID, we used loss curvature to adjust the rank of each LoRA adapter. I'm the first author of the preprint and wrote Triton kernels for the optimizer.
+- **[Reward shaping in GRPO](https://github.com/PritishSaha92/grpo-reward-shaping)** — In my bachelor's thesis, I studied how GRPO assigns credit to wrong maths answers. On a four-bit puzzle, rewarding near misses helped when the policy learned each bit separately and hurt when it scored whole codes. [Paper](https://pritishsaha92.github.io/predictive-is-not-actionable/assets/paper/grpo-reward-shaping.pdf) · [Illustrated article](https://pritishsaha92.github.io/predictive-is-not-actionable/)
+- **[GRIT](https://arxiv.org/abs/2601.00231)** — At RAAPID, we used loss curvature to adjust the rank of each LoRA adapter. I'm the first author of the preprint and prototyped Triton kernels for the optimizer.
 - **[Mixture of Chapters](https://arxiv.org/abs/2603.21096)** — We split a transformer's learned memory into chapters so it can read just the ones it needs. ICLR 2026 NFAM Workshop. [Code](https://github.com/Tasmay-Tibrewal/Memory)
 
 I've also worked on correcting reasoning errors at [TurboML](https://pritishsaha92.github.io/experience/#turboml), clinical NLP at RAAPID and transaction graphs for fraud review at Axis Bank.
