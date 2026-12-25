@@ -1,6 +1,6 @@
 # Pritish Saha
 
-I'm a final-year dual-degree student at **IIT Kharagpur** working on reinforcement learning and language model post-training. I'm interested in how agents learn from experience and combine reasoning skills to solve new problems.
+I'm a final-year dual-degree student at **IIT Kharagpur** working on reinforcement learning and language model post-training. I'm interested in how models learn from mistakes and combine reasoning skills to solve new problems.
 
 [Website](https://pritishsaha92.github.io/) · [Blog](https://pritishsaha92.github.io/blog/) · [Google Scholar](https://scholar.google.com/citations?user=gmXhzpMAAAAJ&hl=en) · [Hugging Face](https://huggingface.co/Pritish92) · [LinkedIn](https://www.linkedin.com/in/pritish-saha-436a1922a/) · [CV](https://pritishsaha92.github.io/data/Pritish_CV.pdf) · [Email](mailto:pritish171@gmail.com)
 
@@ -8,7 +8,7 @@ I'm a final-year dual-degree student at **IIT Kharagpur** working on reinforceme
 
 As a [MARS fellow](https://pritishsaha92.github.io/research/#predictive-state) at the Cambridge AI Safety Hub, I study how rewards shape what agents remember and whether that memory stays useful when their goals change.
 
-My [master's thesis](https://pritishsaha92.github.io/research/#mtp) looks at how an RL agent decides which repairs to group into a single maintenance visit and which can wait.
+For my [master's thesis](https://pritishsaha92.github.io/research/#mtp), I study how an RL agent weighs the savings from grouping repairs into one visit against the risk of waiting.
 
 ## Selected work
 
